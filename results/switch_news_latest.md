@@ -1,8 +1,12 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-11-30 01:32 (UTC+8)
+更新时间：2026-12-01 06:03 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [刀剑封魔录|官方中文|移植版|](https://www.gamer520.com/127007.html) (2026-11-30T06:02:16+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1792820/ss_7f2b52b29c48a7c6e2473d8c1082a3fcb67269dd.1920x1080.jpg?t=1645602620)
+- [轩辕剑5|官方中文|移植版|](https://www.gamer520.com/127005.html) (2026-11-30T06:00:07+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1728520/capsule_616x353.jpg?t=1681969307)
 - [喵斯快跑|官方中文|本体+6.9.0升补+2DLC|NSZ|原版|](https://www.gamer520.com/6990.html) (2026-11-28T06:00:42+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1055810/capsule_616x353.jpg?t=1657533782)
 - [电锯甜心 重制(RePOP)|豪华中文|本体+1.22升补|NSZ|原版|](https://www.gamer520.com/82001.html) (2026-11-28T06:00:22+08:00)
@@ -39,7 +43,3 @@
   ![封面](https://img-eshop.cdn.nintendo.net/i/24c40bef26ff6732050d0bfba87d48b3eeaf45fa793bbc06295e82d5e286ac08.jpg?w=1000)
 - [星之海|官方中文|本体+3.0.60151a升补+1DLC|NSP|原版|](https://www.gamer520.com/63797.html) (2026-11-21T05:03:02+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1244090/extras/Steam_steam-content-header.png?t=1692718109)
-- [异度之刃3|官方中文|本体+3.0.0升补+4DLC|NSP|](https://www.gamer520.com/48547.html) (2026-11-21T05:00:39+08:00)
-  ![封面](https://img-eshop.cdn.nintendo.net/i/0ac5696ab20a973a48d2d5b9c3c8863e325a61b89ce31db49e045400e33664f1.jpg?w=1000)
-- [绝对魔权 Absolum|官方中文|本体+1.2.2升补|NSZ|](https://www.gamer520.com/100627.html) (2026-11-20T06:12:11+08:00)
-  ![封面](https://s1.imagehub.cc/images/2025/10/09/2b65bd61d1cde996ba14e8ef0bc8d87f.jpg)
