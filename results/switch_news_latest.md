@@ -1,8 +1,14 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-02 14:35 (UTC+8)
+更新时间：2026-12-03 19:04 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [小猫咪大城市 Little Kitty, Big City|官方中文|本体+1.26.11.17_7693升补|NSZ|原版|](https://www.gamer520.com/76397.html) (2026-12-03T06:03:22+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1177980/capsule_616x353_schinese.jpg?t=1715274399)
+- [我的世界 地下城2|豪华中文|本体+1.2.2.0升补+1DLC|NSP|](https://www.gamer520.com/122991.html) (2026-12-03T06:02:22+08:00)
+  ![封面](https://img.odbgo.com/i/2026/09/29/6abb6ebf73e3c.jpg)
+- [大战略 SSB 2 Daisenryaku SSB 2|官方中文|本体+1.0.15升补|XCI|](https://www.gamer520.com/110032.html) (2026-12-03T06:00:51+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3941780/298a3ca5f3faf92c6aa576401575240bc44fab3e/capsule_616x353.jpg?t=1772091342)
 - [火影忍者 终极风暴羁绊|港版中文|本体+1.7.1补丁+11DLC|NSZ|原版|](https://www.gamer520.com/67803.html) (2026-12-02T06:58:17+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1020790/capsule_616x353_schinese.jpg?t=1706137497)
 - [亰都幻都 樱花幻舞|官方中文|本体+1.0.4升补+39DLC|NSZ|原版|](https://www.gamer520.com/118194.html) (2026-12-02T06:55:46+08:00)
@@ -37,9 +43,3 @@
   ![封面](https://assets.nintendo.com/image/upload/c_limit,w_1280/f_auto/q_auto/store/software/switch/70010000025588/Video/posters/aad6992e5fabe01db95517430d9dd6b04fa27a72f20892d907b32f61cf26d9dd)
 - [地心护核者 Core Keeper|官方中文|本体+1.3.1.0升补|NSP|原版|](https://www.gamer520.com/83617.html) (2026-12-02T06:13:43+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1621690/capsule_616x353_schinese.jpg?t=1698224563)
-- [班迪与黑暗复兴 Bendy and the Dark Revival|官方中文|本体+2.1.1升补|NSZ|原版|](https://www.gamer520.com/96002.html) (2026-12-02T06:12:16+08:00)
-  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/ncom/software/switch/70010000095084/7ef29361c83a4952a12fa3c0d868c2010315682eb9b34f1bbaa5a542acf93623)
-- [动物迷城 Back to the Dawn|官方中文|本体+1.0.0.5升补+3DLC|NSZ|](https://www.gamer520.com/109739.html) (2026-12-02T06:11:21+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3700590/307f9ce3fdaa17acd25bb539bfc7fe75c03fb892/capsule_616x353_schinese.jpg?t=1752825275)
-- [苍翼 混沌效应X|官方中文|本体+V11升补+43DLC|NSZ|](https://www.gamer520.com/108565.html) (2026-12-02T06:11:02+08:00)
-  ![封面](https://img-eshop.cdn.nintendo.net/i/6958fa587e08dfa7ada9186055cadf91cdd0252027dfa6b573d190eb310a1b5c.jpg?w=1000)
