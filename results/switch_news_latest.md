@@ -1,8 +1,14 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-03 19:04 (UTC+8)
+更新时间：2026-12-05 01:48 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [Switch 23.5.0固件+1.12.2整合包系统稳定版](https://www.gamer520.com/122908.html) (2026-12-04T06:30:19+08:00)
+  ![封面](https://ig.2468c.com/2024/10/14/fca526dc78872.jpg)
+- [Switch Firmware 历代固件+23.5.0](https://www.gamer520.com/61541.html) (2026-12-04T06:00:49+08:00)
+  ![封面](https://s1.imagehub.cc/images/2025/05/14/510b01958ec3877de8d35f3a135de75f.jpg)
+- [勇者斗恶龙怪物仙境4|豪华中文|本体+1.0.1升补+20DLC|NSP|](https://www.gamer520.com/127274.html) (2026-12-03T09:01:08+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3681610/7d921787ba51cb0a91f905405e400e03dce6edd2/capsule_616x353_schinese.jpg?t=1795769522)
 - [小猫咪大城市 Little Kitty, Big City|官方中文|本体+1.26.11.17_7693升补|NSZ|原版|](https://www.gamer520.com/76397.html) (2026-12-03T06:03:22+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1177980/capsule_616x353_schinese.jpg?t=1715274399)
 - [我的世界 地下城2|豪华中文|本体+1.2.2.0升补+1DLC|NSP|](https://www.gamer520.com/122991.html) (2026-12-03T06:02:22+08:00)
@@ -37,9 +43,3 @@
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1888350/capsule_616x353.jpg?t=1684415021)
 - [指环王 北境之战 The Lord of the Rings|官方中文|本体+1.0.3升补|NSZ|](https://www.gamer520.com/119860.html) (2026-12-02T06:30:20+08:00)
   ![封面](https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_1200/store/software/switch/70010000080833/1894c70908d321be82200a6b211c4373ffd126cc05b19c6533df9e8069fdd453)
-- [怪物火车2 支持者版|官方中文|本体+2.3.0升补+1DLC|NSZ|原版|](https://www.gamer520.com/93184.html) (2026-12-02T06:20:47+08:00)
-  ![封面](https://s1.imagehub.cc/images/2025/05/22/a41051caaa6604d8b4e7fbc37c1db557.jpg)
-- [倾听 EQQO|官方中文|本体+1.1.1升补|NSP|](https://www.gamer520.com/127173.html) (2026-12-02T06:15:32+08:00)
-  ![封面](https://assets.nintendo.com/image/upload/c_limit,w_1280/f_auto/q_auto/store/software/switch/70010000025588/Video/posters/aad6992e5fabe01db95517430d9dd6b04fa27a72f20892d907b32f61cf26d9dd)
-- [地心护核者 Core Keeper|官方中文|本体+1.3.1.0升补|NSP|原版|](https://www.gamer520.com/83617.html) (2026-12-02T06:13:43+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1621690/capsule_616x353_schinese.jpg?t=1698224563)
