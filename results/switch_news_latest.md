@@ -1,8 +1,14 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-05 01:48 (UTC+8)
+更新时间：2026-12-06 01:50 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [GTA5侠盗猎车手5|中文|移植版|](https://www.gamer520.com/127418.html) (2026-12-05T06:15:24+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/05/6b1379df76fb7.jpg)
+- [新绝代双骄1+2+3|官方中文|移植版|](https://www.gamer520.com/127416.html) (2026-12-05T06:10:21+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/05/6b1379014f542.jpg)
+- [星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|](https://www.gamer520.com/127414.html) (2026-12-05T06:00:17+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2097570/8339fdcd84ea485ec4a719f6a4577721f2a55852/capsule_616x353.jpg?t=1747059659)
 - [Switch 23.5.0固件+1.12.2整合包系统稳定版](https://www.gamer520.com/122908.html) (2026-12-04T06:30:19+08:00)
   ![封面](https://ig.2468c.com/2024/10/14/fca526dc78872.jpg)
 - [Switch Firmware 历代固件+23.5.0](https://www.gamer520.com/61541.html) (2026-12-04T06:00:49+08:00)
@@ -37,9 +43,3 @@
   ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000110884/ec1ee62f53237ab943bae751eefd086e8dea67e4df49a74f6425ec28b3369617)
 - [呓语小镇 Whisper of the House|官方中文|本体+1.3.0.0升补|NSZ|](https://www.gamer520.com/118511.html) (2026-12-02T06:34:30+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2589500/e057507dce9130d65cdfc20216f7955f64f739bb/capsule_616x353_schinese.jpg?t=1758546629)
-- [星之终途 Stella of The End|官方中文|本体+1.0.2升补|NSZ|原版|](https://www.gamer520.com/86098.html) (2026-12-02T06:33:50+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2510770/capsule_616x353.jpg?t=1732683182)
-- [浅红2|官方中文|本体+1.31升补+4DLC|NSZ|原版|](https://www.gamer520.com/41061.html) (2026-12-02T06:31:12+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1888350/capsule_616x353.jpg?t=1684415021)
-- [指环王 北境之战 The Lord of the Rings|官方中文|本体+1.0.3升补|NSZ|](https://www.gamer520.com/119860.html) (2026-12-02T06:30:20+08:00)
-  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_1200/store/software/switch/70010000080833/1894c70908d321be82200a6b211c4373ffd126cc05b19c6533df9e8069fdd453)
