@@ -1,8 +1,16 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-07 01:47 (UTC+8)
+更新时间：2026-12-08 06:33 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [宝可梦 pokopia|官方中文|移植版|](https://www.gamer520.com/130422.html) (2026-12-07T06:50:04+08:00)
+  ![封面](https://img.odbgo.com/i/2026/11/06/6aed0c27ce8c5.jpg)
+- [辐射 新维加斯|汉化中文|移植版|](https://www.gamer520.com/130398.html) (2026-12-07T06:02:16+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/07/6b161eed646af.jpg)
+- [失落的星球3|汉化中文|移植版|](https://www.gamer520.com/130400.html) (2026-12-07T06:00:55+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/07/6b161f6c7c7ea.jpg)
+- [X战警前传 金刚狼|汉化中文|移植版|](https://www.gamer520.com/130396.html) (2026-12-07T06:00:17+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/07/6b161e4fdaf80.jpg)
 - [GTA5侠盗猎车手5|中文|移植版|](https://www.gamer520.com/127418.html) (2026-12-05T06:15:24+08:00)
   ![封面](https://img.odbgo.com/i/2026/12/05/6b1379df76fb7.jpg)
 - [新绝代双骄1+2+3|官方中文|移植版|](https://www.gamer520.com/127416.html) (2026-12-05T06:10:21+08:00)
@@ -35,11 +43,3 @@
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3669620/551bc7d10ffe0dab2dceeb6add75cf47a2e4d8ac/capsule_616x353.jpg?t=1794319205)
 - [离奇发现|官方中文|本体+1.0.7升补|NSZ|原版|](https://www.gamer520.com/43251.html) (2026-12-02T06:37:55+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1605320/capsule_616x353.jpg?t=1665607126)
-- [火灵之源 Solateria|官方中文|本体+1.0.6升补|NSZ|](https://www.gamer520.com/118712.html) (2026-12-02T06:37:38+08:00)
-  ![封面](https://v1.imagehub.cc/images/2026/03/13/bc86df080521652a60b9922d940a5ce3.jpg)
-- [异能缉凶 Staffer Case|官方中文|本体+3.2.0升补|NSZ|原版|](https://www.gamer520.com/93536.html) (2026-12-02T06:36:13+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2128480/capsule_616x353.jpg?t=1715243869)
-- [最终夺回小分队 TheLastSalvageSquad|官方中文|本体+1.0.4升补|NSZ|](https://www.gamer520.com/116087.html) (2026-12-02T06:35:30+08:00)
-  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000110884/ec1ee62f53237ab943bae751eefd086e8dea67e4df49a74f6425ec28b3369617)
-- [呓语小镇 Whisper of the House|官方中文|本体+1.3.0.0升补|NSZ|](https://www.gamer520.com/118511.html) (2026-12-02T06:34:30+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2589500/e057507dce9130d65cdfc20216f7955f64f739bb/capsule_616x353_schinese.jpg?t=1758546629)
