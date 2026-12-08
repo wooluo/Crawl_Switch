@@ -1,9 +1,13 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-08 06:33 (UTC+8)
+更新时间：2026-12-09 05:14 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
-- [宝可梦 pokopia|官方中文|移植版|](https://www.gamer520.com/130422.html) (2026-12-07T06:50:04+08:00)
+- [超级马里奥网球狂热|官方中文|NS2移植版|](https://www.gamer520.com/130454.html) (2026-12-08T06:10:57+08:00)
+  ![封面](https://img.odbgo.com/i/2026/11/05/6aebbeae5c63c.jpg)
+- [极速融合赛车|官方中文|NS移植版|](https://www.gamer520.com/130456.html) (2026-12-08T06:00:38+08:00)
+  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000096904/f10f7517f94ce8630b76b1654eb5a79d316e18d4e9bc279a74e6964fe3f8ce86)
+- [宝可梦 pokopia|官方中文|NS2移植版|](https://www.gamer520.com/130422.html) (2026-12-07T06:50:04+08:00)
   ![封面](https://img.odbgo.com/i/2026/11/06/6aed0c27ce8c5.jpg)
 - [辐射 新维加斯|汉化中文|移植版|](https://www.gamer520.com/130398.html) (2026-12-07T06:02:16+08:00)
   ![封面](https://img.odbgo.com/i/2026/12/07/6b161eed646af.jpg)
@@ -39,7 +43,3 @@
   ![封面](https://img.odbgo.com/i/2026/11/05/6aebce1f2cc58.jpg)
 - [卢湖采风 Lou’s Lagoon|官方中文|本体+1.2.1升补+1DLC|NSP|](https://www.gamer520.com/120972.html) (2026-12-02T06:39:43+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2100020/a8441989bc80e295739a83fba45f8d8da15ef780/capsule_616x353_schinese.jpg?t=1787218507)
-- [战锤幸存者 Warhammer Survivors|官方中文|本体+v2.1.7升补|NSP|](https://www.gamer520.com/125740.html) (2026-12-02T06:38:19+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3669620/551bc7d10ffe0dab2dceeb6add75cf47a2e4d8ac/capsule_616x353.jpg?t=1794319205)
-- [离奇发现|官方中文|本体+1.0.7升补|NSZ|原版|](https://www.gamer520.com/43251.html) (2026-12-02T06:37:55+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1605320/capsule_616x353.jpg?t=1665607126)
