@@ -1,8 +1,12 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-10 08:00 (UTC+8)
+更新时间：2026-12-11 10:24 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [塞尔达传说 王国之泪|官方中文|本体+1.5.0升补|NSZ|原版|](https://www.gamer520.com/103808.html) (2026-12-10T06:05:23+08:00)
+  ![封面](https://v1.imagehub.cc/images/2026/02/18/ee72ba1909054f9b1aa273d0d4ccb8b5.jpg)
+- [雷顿教授与蒸汽新世界|官方中文|本体+1.0.1升补+1DLC|NSP|](https://www.gamer520.com/135249.html) (2026-12-10T06:00:33+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3384600/67dc37b01cb82a7a3616e22e796fb2420ba35eee/capsule_616x353_schinese.jpg?t=1796208543)
 - [链兽角斗Chained Beasts|官方中文|本体+1.1.0升补|NSP|](https://www.gamer520.com/124138.html) (2026-12-09T06:13:08+08:00)
   ![封面](https://img.odbgo.com/i/2026/10/16/6ad1912ec4fe2.jpg)
 - [小小梦魇3|官方中文|本体+1.2.2升补+3DLC|NSP|](https://www.gamer520.com/100569.html) (2026-12-09T06:11:44+08:00)
@@ -39,7 +43,3 @@
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1177980/capsule_616x353_schinese.jpg?t=1715274399)
 - [我的世界 地下城2|豪华中文|本体+1.2.2.0升补+1DLC|NSP|](https://www.gamer520.com/122991.html) (2026-12-03T06:02:22+08:00)
   ![封面](https://img.odbgo.com/i/2026/09/29/6abb6ebf73e3c.jpg)
-- [大战略 SSB 2 Daisenryaku SSB 2|官方中文|本体+1.0.15升补|XCI|](https://www.gamer520.com/110032.html) (2026-12-03T06:00:51+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3941780/298a3ca5f3faf92c6aa576401575240bc44fab3e/capsule_616x353.jpg?t=1772091342)
-- [火影忍者 终极风暴羁绊|港版中文|本体+1.7.1补丁+11DLC|NSZ|原版|](https://www.gamer520.com/67803.html) (2026-12-02T06:58:17+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1020790/capsule_616x353_schinese.jpg?t=1706137497)
