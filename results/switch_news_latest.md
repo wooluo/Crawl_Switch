@@ -1,8 +1,18 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-11 10:24 (UTC+8)
+更新时间：2026-12-12 10:12 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [火焰纹章 万缕千丝|官方中文|移植版|](https://www.gamer520.com/142548.html) (2026-12-11T06:50:46+08:00)
+  ![封面](https://img.odbgo.com/i/2026/11/14/6af7a5ae63a4f.jpg)
+- [冥狱战术 Hadean Tactics|官方中文|本体+v2.1.37升补NSP|](https://www.gamer520.com/126816.html) (2026-12-11T06:05:59+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1260590/5190551d1d7317e7fa9d1ed8292be276da6771b2/capsule_616x353_alt_assets_6_schinese.jpg?t=1794947009)
+- [战锤幸存者 Warhammer Survivors|官方中文|本体+3.0.0升补|NSP|](https://www.gamer520.com/125740.html) (2026-12-11T06:03:19+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3669620/551bc7d10ffe0dab2dceeb6add75cf47a2e4d8ac/capsule_616x353.jpg?t=1794319205)
+- [泰拉瑞亚|官方中文|本体+4.6.1升补|NSZ|原版|](https://www.gamer520.com/27194.html) (2026-12-11T06:01:17+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/105600/capsule_616x353.jpg?t=1666290860)
+- [我的世界 基岩版|官方中文|本体+1.26.70升补|NSZ|原版|](https://www.gamer520.com/7500.html) (2026-12-11T06:00:25+08:00)
+  ![封面](https://ig.freer.blog/2023/09/20/0641a862d79b1.jpg)
 - [塞尔达传说 王国之泪|官方中文|本体+1.5.0升补|NSZ|原版|](https://www.gamer520.com/103808.html) (2026-12-10T06:05:23+08:00)
   ![封面](https://v1.imagehub.cc/images/2026/02/18/ee72ba1909054f9b1aa273d0d4ccb8b5.jpg)
 - [雷顿教授与蒸汽新世界|官方中文|本体+1.0.1升补+1DLC|NSP|](https://www.gamer520.com/135249.html) (2026-12-10T06:00:33+08:00)
@@ -33,13 +43,3 @@
   ![封面](https://img.odbgo.com/i/2026/12/05/6b1379014f542.jpg)
 - [星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|](https://www.gamer520.com/127414.html) (2026-12-05T06:00:17+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2097570/8339fdcd84ea485ec4a719f6a4577721f2a55852/capsule_616x353.jpg?t=1747059659)
-- [Switch 23.5.0固件+1.12.2整合包系统稳定版](https://www.gamer520.com/122908.html) (2026-12-04T06:30:19+08:00)
-  ![封面](https://ig.2468c.com/2024/10/14/fca526dc78872.jpg)
-- [Switch Firmware 历代固件+23.5.0](https://www.gamer520.com/61541.html) (2026-12-04T06:00:49+08:00)
-  ![封面](https://s1.imagehub.cc/images/2025/05/14/510b01958ec3877de8d35f3a135de75f.jpg)
-- [勇者斗恶龙怪物仙境4|豪华中文|本体+1.0.1升补+20DLC|NSP|](https://www.gamer520.com/127274.html) (2026-12-03T09:01:08+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3681610/7d921787ba51cb0a91f905405e400e03dce6edd2/capsule_616x353_schinese.jpg?t=1795769522)
-- [小猫咪大城市 Little Kitty, Big City|官方中文|本体+1.26.11.17_7693升补|NSZ|原版|](https://www.gamer520.com/76397.html) (2026-12-03T06:03:22+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1177980/capsule_616x353_schinese.jpg?t=1715274399)
-- [我的世界 地下城2|豪华中文|本体+1.2.2.0升补+1DLC|NSP|](https://www.gamer520.com/122991.html) (2026-12-03T06:02:22+08:00)
-  ![封面](https://img.odbgo.com/i/2026/09/29/6abb6ebf73e3c.jpg)
