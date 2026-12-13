@@ -1,8 +1,14 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-12 10:12 (UTC+8)
+更新时间：2026-12-13 08:58 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [空洞骑士 丝之歌|豪华中文|本体+1.1.33182升补|NSP|原版|](https://www.gamer520.com/98894.html) (2026-12-12T06:10:22+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/12/6b1ca54f6cc52.jpg)
+- [世界终焉的物语|豪华中文|NSP|](https://www.gamer520.com/147538.html) (2026-12-12T06:02:34+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/12/6b1cb1597dcf8.jpg)
+- [武林群侠传|官方中文|移植版|](https://www.gamer520.com/147536.html) (2026-12-12T06:00:14+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/12/6b1caf8e3a9b7.jpg)
 - [火焰纹章 万缕千丝|官方中文|移植版|](https://www.gamer520.com/142548.html) (2026-12-11T06:50:46+08:00)
   ![封面](https://img.odbgo.com/i/2026/11/14/6af7a5ae63a4f.jpg)
 - [冥狱战术 Hadean Tactics|官方中文|本体+v2.1.37升补NSP|](https://www.gamer520.com/126816.html) (2026-12-11T06:05:59+08:00)
@@ -37,9 +43,3 @@
   ![封面](https://img.odbgo.com/i/2026/12/07/6b161f6c7c7ea.jpg)
 - [X战警前传 金刚狼|汉化中文|移植版|](https://www.gamer520.com/130396.html) (2026-12-07T06:00:17+08:00)
   ![封面](https://img.odbgo.com/i/2026/12/07/6b161e4fdaf80.jpg)
-- [GTA5侠盗猎车手5|中文|移植版|](https://www.gamer520.com/127418.html) (2026-12-05T06:15:24+08:00)
-  ![封面](https://img.odbgo.com/i/2026/12/05/6b1379df76fb7.jpg)
-- [新绝代双骄1+2+3|官方中文|移植版|](https://www.gamer520.com/127416.html) (2026-12-05T06:10:21+08:00)
-  ![封面](https://img.odbgo.com/i/2026/12/05/6b1379014f542.jpg)
-- [星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|](https://www.gamer520.com/127414.html) (2026-12-05T06:00:17+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2097570/8339fdcd84ea485ec4a719f6a4577721f2a55852/capsule_616x353.jpg?t=1747059659)
