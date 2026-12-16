@@ -1,10 +1,12 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-16 12:12 (UTC+8)
+更新时间：2026-12-17 03:26 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
-- [塞尔达 时之笛 重制版|官方中文|移植版|](https://www.gamer520.com/152440.html) (2026-12-16T06:50:18+08:00)
+- [塞尔达 时之笛 重制版|官方中文|移植版|](https://www.gamer520.com/152440.html) (2026-12-16T13:02:19+08:00)
   ![封面](https://img.odbgo.com/i/2026/11/05/6aec4b0663a21.jpg)
+- [超级马里奥赛车世界|官方中文|移植版|](https://www.gamer520.com/152442.html) (2026-12-16T06:00:53+08:00)
+  ![封面](https://img.odbgo.com/i/2026/11/03/6ae9a4ad04275.jpg)
 - [咚奇刚 蕉力全开|官方中文|移植版|](https://www.gamer520.com/152401.html) (2026-12-16T00:37:48+08:00)
   ![封面](https://img.odbgo.com/i/2026/11/04/6aea8231e150e.jpg)
 - [冥狱战术 Hadean Tactics|官方中文|本体+v3.1.02升补NSP|](https://www.gamer520.com/126816.html) (2026-12-15T06:50:59+08:00)
@@ -41,5 +43,3 @@
   ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000026218/d8a2f0b4cbe55aff46170d7e73024399188df361b12b51bf1f11deb30ba5b952)
 - [甘露岛 温馨的农场商店|官方中文|本体+1.0.11升补+2DLC|NSZ|原版|](https://www.gamer520.com/89774.html) (2026-12-14T03:00:29+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2711030/capsule_616x353.jpg?t=1741359806)
-- [王冠的守护者 传奇归来 Defender of the Crown|官方中文|本体+1.0.6升补|NSZ|](https://www.gamer520.com/120056.html) (2026-12-14T03:00:09+08:00)
-  ![封面](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4208140/bba54421592eeaea8c83d6105a04be103f2c47cd/capsule_616x353.jpg?t=1786625969)
