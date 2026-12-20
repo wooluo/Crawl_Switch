@@ -1,8 +1,16 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-19 23:02 (UTC+8)
+更新时间：2026-12-20 23:11 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|](https://www.gamer520.com/152754.html) (2026-12-20T03:10:20+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2555950/6ab663c9c46b164387127f01f5c7cb2abdcf2810/capsule_616x353.jpg?t=1762930962)
+- [以撒的结合 胎衣+|官方中文|本体+1.7.17升补|NSP|](https://www.gamer520.com/7379.html) (2026-12-20T03:05:03+08:00)
+  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000000076/d78049b5e6bfc2b0a92237a5463910856bdb5a549773a68f60ea21c632ae7c63)
+- [战壕惊魂 CONSCRIPT|官方中文|本体+1.0.4升补+2DLC|NSZ|原版|](https://www.gamer520.com/79762.html) (2026-12-20T03:01:25+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1286990/capsule_616x353_schinese.jpg?t=1721641392)
+- [青鬼 蓝莓温泉之谜 Aooni The Horror of Blueberry Onsen|官方中文|本体+1.0.7升补|NSZ|原版|](https://www.gamer520.com/91955.html) (2026-12-20T03:00:54+08:00)
+  ![封面](https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9f20ff28/products/D70010000091842/heroBanner/2ba7330a9c97d5c0f6214596f754309bf39c29bb15aa76a179c46f5659da0470.jpg?sw=1368&strip=false)
 - [空洞骑士 丝之歌|豪华中文|本体+1.1.33404升补|NSP|原版|](https://www.gamer520.com/98894.html) (2026-12-18T06:50:22+08:00)
   ![封面](https://img.odbgo.com/i/2026/12/12/6b1ca54f6cc52.jpg)
 - [恶魔城 贝尔蒙特的诅咒|官方中文|本体+1.1.5升补+2DLC|NSP|](https://www.gamer520.com/123961.html) (2026-12-18T05:10:01+08:00)
@@ -35,11 +43,3 @@
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2163330/capsule_616x353_schinese.jpg?t=1690803364)
 - [尤卡莱莉与无妄巢穴|官方中文|本体+1.0.5升补+1DLC|XCI|](https://www.gamer520.com/5817.html) (2026-12-17T06:00:36+08:00)
   ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000018416/54c4becb698b8d753e199e4f47335a0fd0e9a0c7f445631cf3b2de8aa459b77b)
-- [苍蓝雷霆 GUNVOLT 三棱合极版 Azure Striker|官方中文|本体+2.1.3升补|NSZ|原版|](https://www.gamer520.com/96643.html) (2026-12-17T06:00:00+08:00)
-  ![封面](https://img-eshop.cdn.nintendo.net/i/99dd0cfcfdc8812f07524c8e659c86a05b7a355831635c344083423a3e0c73f2.jpg?w=1920)
-- [塞尔达 时之笛 重制版|官方中文|移植版|](https://www.gamer520.com/152440.html) (2026-12-16T13:02:19+08:00)
-  ![封面](https://img.odbgo.com/i/2026/11/05/6aec4b0663a21.jpg)
-- [超级马里奥赛车世界|官方中文|移植版|](https://www.gamer520.com/152442.html) (2026-12-16T06:00:53+08:00)
-  ![封面](https://img.odbgo.com/i/2026/11/03/6ae9a4ad04275.jpg)
-- [咚奇刚 蕉力全开|官方中文|移植版|](https://www.gamer520.com/152401.html) (2026-12-16T00:37:48+08:00)
-  ![封面](https://img.odbgo.com/i/2026/11/04/6aea8231e150e.jpg)
