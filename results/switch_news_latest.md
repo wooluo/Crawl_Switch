@@ -1,8 +1,14 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-20 23:11 (UTC+8)
+更新时间：2026-12-22 02:40 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [链兽角斗Chained Beasts|官方中文|本体+1.2.0升补|NSP|](https://www.gamer520.com/124138.html) (2026-12-21T05:10:08+08:00)
+  ![封面](https://img.odbgo.com/i/2026/10/16/6ad1912ec4fe2.jpg)
+- [灰姑娘的玻璃鞋 Cendrillon palikA|官方中文|NSP|](https://www.gamer520.com/152806.html) (2026-12-21T05:02:38+08:00)
+  ![封面](https://img-eshop.cdn.nintendo.net/i/f7a548ade94623f0231d0a761c94bcc36311e0e7e565d61c157b31de4ccbcb2a.jpg?w=1000)
+- [Itta|官方中文|本体+1.63升补|NSP|](https://www.gamer520.com/152804.html) (2026-12-21T05:00:08+08:00)
+  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000014723/c9d43128b9154de3a6a2c305c8e8b852fd6729da687dfa3f7d00cdef81ad778c)
 - [百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|](https://www.gamer520.com/152754.html) (2026-12-20T03:10:20+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2555950/6ab663c9c46b164387127f01f5c7cb2abdcf2810/capsule_616x353.jpg?t=1762930962)
 - [以撒的结合 胎衣+|官方中文|本体+1.7.17升补|NSP|](https://www.gamer520.com/7379.html) (2026-12-20T03:05:03+08:00)
@@ -37,9 +43,3 @@
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3934250/extras/7ce086eb01c31765b7985af92fb5b980.avif?t=1785345724)
 - [异星探险家|官方中文|本体+1.47.12.0升补+2DLC|NSZ|原版|](https://www.gamer520.com/26303.html) (2026-12-17T06:05:52+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/361420/capsule_616x353.jpg?t=1701658983)
-- [地心护核者 Core Keeper|官方中文|本体+1.3.1.1升补|NSP|原版|](https://www.gamer520.com/83617.html) (2026-12-17T06:02:43+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1621690/capsule_616x353_schinese.jpg?t=1698224563)
-- [又一个僵尸幸存者|官方中文|NSP|](https://www.gamer520.com/152530.html) (2026-12-17T06:01:16+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2163330/capsule_616x353_schinese.jpg?t=1690803364)
-- [尤卡莱莉与无妄巢穴|官方中文|本体+1.0.5升补+1DLC|XCI|](https://www.gamer520.com/5817.html) (2026-12-17T06:00:36+08:00)
-  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000018416/54c4becb698b8d753e199e4f47335a0fd0e9a0c7f445631cf3b2de8aa459b77b)
