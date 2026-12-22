@@ -1,8 +1,12 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-22 02:40 (UTC+8)
+更新时间：2026-12-23 00:36 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [三国群英传1-7|移植版|](https://www.gamer520.com/152844.html) (2026-12-22T05:00:26+08:00)
+  ![封面](https://v1.imagehub.cc/images/2025/12/24/713def071417f0f38eda7eee47acc0b6.jpg)
+- [月夜响荡曲 Rebirth|豪华中文|移植版|](https://www.gamer520.com/152846.html) (2026-12-22T03:00:52+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/22/6b29ce217adc4.jpg)
 - [链兽角斗Chained Beasts|官方中文|本体+1.2.0升补|NSP|](https://www.gamer520.com/124138.html) (2026-12-21T05:10:08+08:00)
   ![封面](https://img.odbgo.com/i/2026/10/16/6ad1912ec4fe2.jpg)
 - [灰姑娘的玻璃鞋 Cendrillon palikA|官方中文|NSP|](https://www.gamer520.com/152806.html) (2026-12-21T05:02:38+08:00)
@@ -39,7 +43,3 @@
   ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000094248/3c6fd7493953c13880bca79685d6bbc68f01ef338371289827c90701507916f1)
 - [勇气默示录HD 高清重制|官方中文|移植版|](https://www.gamer520.com/152525.html) (2026-12-17T06:50:44+08:00)
   ![封面](https://img.odbgo.com/i/2026/12/17/6b236104868d3.jpg)
-- [静谧田园 Village in the Shade|官方中文|本体+1.3.3升补|NSP|](https://www.gamer520.com/119502.html) (2026-12-17T06:10:30+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3934250/extras/7ce086eb01c31765b7985af92fb5b980.avif?t=1785345724)
-- [异星探险家|官方中文|本体+1.47.12.0升补+2DLC|NSZ|原版|](https://www.gamer520.com/26303.html) (2026-12-17T06:05:52+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/361420/capsule_616x353.jpg?t=1701658983)
