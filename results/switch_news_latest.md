@@ -1,8 +1,12 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-24 00:22 (UTC+8)
+更新时间：2026-12-25 00:13 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [永恒传说 重制版 Tales of Eternia|官方中文|本体+v2.2.0升补|NSP|](https://www.gamer520.com/124020.html) (2026-12-24T05:10:17+08:00)
+  ![封面](https://img-eshop.cdn.nintendo.net/i/02bbceb6226179f76015215ddfb014738b2869c67b0c8a64cba06d6e104e2080.jpg?w=1000)
+- [怪物舞会XXL.Monster Prom XXL|官方中文|本体+1.4升补|NSP|](https://www.gamer520.com/152954.html) (2026-12-24T05:00:42+08:00)
+  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000016512/Video/posters/5780d238e3a5929e43be6c606d35e40c9edec5e3425711762fd62d6b967883a8)
 - [雷顿教授与蒸汽新世界|官方中文|本体+1.0.2升补+1DLC|NSP|](https://www.gamer520.com/135249.html) (2026-12-23T06:15:33+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3384600/67dc37b01cb82a7a3616e22e796fb2420ba35eee/capsule_616x353_schinese.jpg?t=1796208543)
 - [星之海洋 初次启程R|官方中文|NSP|](https://www.gamer520.com/118344.html) (2026-12-23T06:05:41+08:00)
@@ -39,7 +43,3 @@
   ![封面](https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9f20ff28/products/D70010000091842/heroBanner/2ba7330a9c97d5c0f6214596f754309bf39c29bb15aa76a179c46f5659da0470.jpg?sw=1368&strip=false)
 - [空洞骑士 丝之歌|豪华中文|本体+1.1.33404升补|NSP|原版|](https://www.gamer520.com/98894.html) (2026-12-18T06:50:22+08:00)
   ![封面](https://img.odbgo.com/i/2026/12/12/6b1ca54f6cc52.jpg)
-- [恶魔城 贝尔蒙特的诅咒|官方中文|本体+1.1.5升补+2DLC|NSP|](https://www.gamer520.com/123961.html) (2026-12-18T05:10:01+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/4231820/03a29ad783287b690ab8fab0496d26b05cb872e7/capsule_616x353.jpg?t=1788478863)
-- [我的世界 基岩版|官方中文|本体+1.26.71升补|NSZ|原版|](https://www.gamer520.com/7500.html) (2026-12-18T05:08:25+08:00)
-  ![封面](https://ig.freer.blog/2023/09/20/0641a862d79b1.jpg)
