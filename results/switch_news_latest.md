@@ -1,8 +1,14 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-25 00:13 (UTC+8)
+更新时间：2026-12-26 00:21 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [孤岛猎神.Day of the Shell|官方中文|本体+1.3升补|NSP|](https://www.gamer520.com/153047.html) (2026-12-25T05:10:16+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3008340/capsule_616x353.jpg?t=1753807951)
+- [网球王子 心跳求生 Tie break ♡ game.The Prince of Tennis: Doki Doki Survival – Eternal Passion! Tie Break Game|官方中文|本体+1.2.1升补|NSP|](https://www.gamer520.com/153045.html) (2026-12-25T05:01:49+08:00)
+  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3907380/2a17f4ed17777966d78791ddb912f061468e32cb/capsule_616x353_schinese.jpg?t=1785337231)
+- [猎厨狂欢 美食探险之旅 SEDAP A Culinary|官方中文|本体+1.1.4升补|NSZ|](https://www.gamer520.com/101314.html) (2026-12-25T05:00:18+08:00)
+  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000107091/aa3a90364486d499da7ff62f30ec14922d4418f01701811a2d8efcfc0736aa5d)
 - [永恒传说 重制版 Tales of Eternia|官方中文|本体+v2.2.0升补|NSP|](https://www.gamer520.com/124020.html) (2026-12-24T05:10:17+08:00)
   ![封面](https://img-eshop.cdn.nintendo.net/i/02bbceb6226179f76015215ddfb014738b2869c67b0c8a64cba06d6e104e2080.jpg?w=1000)
 - [怪物舞会XXL.Monster Prom XXL|官方中文|本体+1.4升补|NSP|](https://www.gamer520.com/152954.html) (2026-12-24T05:00:42+08:00)
@@ -37,9 +43,3 @@
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2555950/6ab663c9c46b164387127f01f5c7cb2abdcf2810/capsule_616x353.jpg?t=1762930962)
 - [以撒的结合 胎衣+|官方中文|本体+1.7.17升补|NSP|](https://www.gamer520.com/7379.html) (2026-12-20T03:05:03+08:00)
   ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000000076/d78049b5e6bfc2b0a92237a5463910856bdb5a549773a68f60ea21c632ae7c63)
-- [战壕惊魂 CONSCRIPT|官方中文|本体+1.0.4升补+2DLC|NSZ|原版|](https://www.gamer520.com/79762.html) (2026-12-20T03:01:25+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/1286990/capsule_616x353_schinese.jpg?t=1721641392)
-- [青鬼 蓝莓温泉之谜 Aooni The Horror of Blueberry Onsen|官方中文|本体+1.0.7升补|NSZ|原版|](https://www.gamer520.com/91955.html) (2026-12-20T03:00:54+08:00)
-  ![封面](https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9f20ff28/products/D70010000091842/heroBanner/2ba7330a9c97d5c0f6214596f754309bf39c29bb15aa76a179c46f5659da0470.jpg?sw=1368&strip=false)
-- [空洞骑士 丝之歌|豪华中文|本体+1.1.33404升补|NSP|原版|](https://www.gamer520.com/98894.html) (2026-12-18T06:50:22+08:00)
-  ![封面](https://img.odbgo.com/i/2026/12/12/6b1ca54f6cc52.jpg)
