@@ -1,8 +1,12 @@
 # Nintendo Switch 游戏信息
-更新时间：2026-12-26 00:21 (UTC+8)
+更新时间：2026-12-26 23:38 (UTC+8)
 
 ✅ 共找到 20 条游戏信息：
 
+- [恶灵附身|豪华中文|移植版|](https://www.gamer520.com/153120.html) (2026-12-26T06:35:55+08:00)
+  ![封面](https://img.odbgo.com/i/2026/12/26/6b2f313eb19b6.jpg)
+- [幻想三国志1-4|官方中文|移植版|](https://www.gamer520.com/153099.html) (2026-12-26T06:00:54+08:00)
+  ![封面](https://s1.imagehub.cc/images/2025/06/12/a540fffc474d34e6cbe76f4cb6f443c1.jpg)
 - [孤岛猎神.Day of the Shell|官方中文|本体+1.3升补|NSP|](https://www.gamer520.com/153047.html) (2026-12-25T05:10:16+08:00)
   ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/3008340/capsule_616x353.jpg?t=1753807951)
 - [网球王子 心跳求生 Tie break ♡ game.The Prince of Tennis: Doki Doki Survival – Eternal Passion! Tie Break Game|官方中文|本体+1.2.1升补|NSP|](https://www.gamer520.com/153045.html) (2026-12-25T05:01:49+08:00)
@@ -39,7 +43,3 @@
   ![封面](https://img-eshop.cdn.nintendo.net/i/f7a548ade94623f0231d0a761c94bcc36311e0e7e565d61c157b31de4ccbcb2a.jpg?w=1000)
 - [Itta|官方中文|本体+1.63升补|NSP|](https://www.gamer520.com/152804.html) (2026-12-21T05:00:08+08:00)
   ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000014723/c9d43128b9154de3a6a2c305c8e8b852fd6729da687dfa3f7d00cdef81ad778c)
-- [百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|](https://www.gamer520.com/152754.html) (2026-12-20T03:10:20+08:00)
-  ![封面](https://shared.cdn.queniuqe.com/store_item_assets/steam/apps/2555950/6ab663c9c46b164387127f01f5c7cb2abdcf2810/capsule_616x353.jpg?t=1762930962)
-- [以撒的结合 胎衣+|官方中文|本体+1.7.17升补|NSP|](https://www.gamer520.com/7379.html) (2026-12-20T03:05:03+08:00)
-  ![封面](https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000000076/d78049b5e6bfc2b0a92237a5463910856bdb5a549773a68f60ea21c632ae7c63)
